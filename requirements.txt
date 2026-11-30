@@ -1,1 +1,7 @@
+python-telegram-bot>=21.0
 
+pypdf>=5.0.0
+
+img2pdf>=0.5.1
+
+groq>=0.11.0
